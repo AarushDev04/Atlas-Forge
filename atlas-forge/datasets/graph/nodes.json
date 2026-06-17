@@ -1,0 +1,1326 @@
+[
+  {
+    "id": "EMP-0001",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0001",
+      "name": "Platform Person 1",
+      "department": "Engineering",
+      "team": "Platform Engineering",
+      "email": "platform.engineering.1@atlascloud.example",
+      "manager_id": null
+    }
+  },
+  {
+    "id": "EMP-0002",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0002",
+      "name": "Platform Person 2",
+      "department": "Engineering",
+      "team": "Platform Engineering",
+      "email": "platform.engineering.2@atlascloud.example",
+      "manager_id": "EMP-0001"
+    }
+  },
+  {
+    "id": "EMP-0003",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0003",
+      "name": "Platform Person 3",
+      "department": "Engineering",
+      "team": "Platform Engineering",
+      "email": "platform.engineering.3@atlascloud.example",
+      "manager_id": "EMP-0002"
+    }
+  },
+  {
+    "id": "EMP-0004",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0004",
+      "name": "Identity Person 1",
+      "department": "Engineering",
+      "team": "Identity Platform",
+      "email": "identity.platform.1@atlascloud.example",
+      "manager_id": "EMP-0003"
+    }
+  },
+  {
+    "id": "EMP-0005",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0005",
+      "name": "Identity Person 2",
+      "department": "Engineering",
+      "team": "Identity Platform",
+      "email": "identity.platform.2@atlascloud.example",
+      "manager_id": "EMP-0004"
+    }
+  },
+  {
+    "id": "EMP-0006",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0006",
+      "name": "Identity Person 3",
+      "department": "Engineering",
+      "team": "Identity Platform",
+      "email": "identity.platform.3@atlascloud.example",
+      "manager_id": "EMP-0005"
+    }
+  },
+  {
+    "id": "EMP-0007",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0007",
+      "name": "API Person 1",
+      "department": "Engineering",
+      "team": "API Platform",
+      "email": "api.platform.1@atlascloud.example",
+      "manager_id": "EMP-0006"
+    }
+  },
+  {
+    "id": "EMP-0008",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0008",
+      "name": "API Person 2",
+      "department": "Engineering",
+      "team": "API Platform",
+      "email": "api.platform.2@atlascloud.example",
+      "manager_id": "EMP-0007"
+    }
+  },
+  {
+    "id": "EMP-0009",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0009",
+      "name": "API Person 3",
+      "department": "Engineering",
+      "team": "API Platform",
+      "email": "api.platform.3@atlascloud.example",
+      "manager_id": "EMP-0008"
+    }
+  },
+  {
+    "id": "EMP-0010",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0010",
+      "name": "Search Person 1",
+      "department": "Engineering",
+      "team": "Search Platform",
+      "email": "search.platform.1@atlascloud.example",
+      "manager_id": "EMP-0009"
+    }
+  },
+  {
+    "id": "EMP-0011",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0011",
+      "name": "Search Person 2",
+      "department": "Engineering",
+      "team": "Search Platform",
+      "email": "search.platform.2@atlascloud.example",
+      "manager_id": "EMP-0010"
+    }
+  },
+  {
+    "id": "EMP-0012",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0012",
+      "name": "Search Person 3",
+      "department": "Engineering",
+      "team": "Search Platform",
+      "email": "search.platform.3@atlascloud.example",
+      "manager_id": "EMP-0011"
+    }
+  },
+  {
+    "id": "EMP-0013",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0013",
+      "name": "Customer Person 1",
+      "department": "Support",
+      "team": "Customer Support",
+      "email": "customer.support.1@atlascloud.example",
+      "manager_id": "EMP-0012"
+    }
+  },
+  {
+    "id": "EMP-0014",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0014",
+      "name": "Customer Person 2",
+      "department": "Support",
+      "team": "Customer Support",
+      "email": "customer.support.2@atlascloud.example",
+      "manager_id": "EMP-0013"
+    }
+  },
+  {
+    "id": "EMP-0015",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0015",
+      "name": "Customer Person 3",
+      "department": "Support",
+      "team": "Customer Support",
+      "email": "customer.support.3@atlascloud.example",
+      "manager_id": "EMP-0014"
+    }
+  },
+  {
+    "id": "EMP-0016",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0016",
+      "name": "Technical Person 1",
+      "department": "Support",
+      "team": "Technical Support",
+      "email": "technical.support.1@atlascloud.example",
+      "manager_id": "EMP-0015"
+    }
+  },
+  {
+    "id": "EMP-0017",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0017",
+      "name": "Technical Person 2",
+      "department": "Support",
+      "team": "Technical Support",
+      "email": "technical.support.2@atlascloud.example",
+      "manager_id": "EMP-0016"
+    }
+  },
+  {
+    "id": "EMP-0018",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0018",
+      "name": "Technical Person 3",
+      "department": "Support",
+      "team": "Technical Support",
+      "email": "technical.support.3@atlascloud.example",
+      "manager_id": "EMP-0017"
+    }
+  },
+  {
+    "id": "EMP-0019",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0019",
+      "name": "Support Person 1",
+      "department": "Support",
+      "team": "Support Ops",
+      "email": "support.ops.1@atlascloud.example",
+      "manager_id": "EMP-0018"
+    }
+  },
+  {
+    "id": "EMP-0020",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0020",
+      "name": "Support Person 2",
+      "department": "Support",
+      "team": "Support Ops",
+      "email": "support.ops.2@atlascloud.example",
+      "manager_id": "EMP-0019"
+    }
+  },
+  {
+    "id": "EMP-0021",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0021",
+      "name": "Support Person 3",
+      "department": "Support",
+      "team": "Support Ops",
+      "email": "support.ops.3@atlascloud.example",
+      "manager_id": "EMP-0020"
+    }
+  },
+  {
+    "id": "EMP-0022",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0022",
+      "name": "Security Person 1",
+      "department": "Security",
+      "team": "Security Engineering",
+      "email": "security.engineering.1@atlascloud.example",
+      "manager_id": "EMP-0021"
+    }
+  },
+  {
+    "id": "EMP-0023",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0023",
+      "name": "Security Person 2",
+      "department": "Security",
+      "team": "Security Engineering",
+      "email": "security.engineering.2@atlascloud.example",
+      "manager_id": "EMP-0022"
+    }
+  },
+  {
+    "id": "EMP-0024",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0024",
+      "name": "Security Person 3",
+      "department": "Security",
+      "team": "Security Engineering",
+      "email": "security.engineering.3@atlascloud.example",
+      "manager_id": "EMP-0023"
+    }
+  },
+  {
+    "id": "EMP-0025",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0025",
+      "name": "GRC Person 1",
+      "department": "Security",
+      "team": "GRC",
+      "email": "grc.1@atlascloud.example",
+      "manager_id": "EMP-0024"
+    }
+  },
+  {
+    "id": "EMP-0026",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0026",
+      "name": "GRC Person 2",
+      "department": "Security",
+      "team": "GRC",
+      "email": "grc.2@atlascloud.example",
+      "manager_id": "EMP-0025"
+    }
+  },
+  {
+    "id": "EMP-0027",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0027",
+      "name": "GRC Person 3",
+      "department": "Security",
+      "team": "GRC",
+      "email": "grc.3@atlascloud.example",
+      "manager_id": "EMP-0026"
+    }
+  },
+  {
+    "id": "EMP-0028",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0028",
+      "name": "Incident Person 1",
+      "department": "Security",
+      "team": "Incident Response",
+      "email": "incident.response.1@atlascloud.example",
+      "manager_id": "EMP-0027"
+    }
+  },
+  {
+    "id": "EMP-0029",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0029",
+      "name": "Incident Person 2",
+      "department": "Security",
+      "team": "Incident Response",
+      "email": "incident.response.2@atlascloud.example",
+      "manager_id": "EMP-0028"
+    }
+  },
+  {
+    "id": "EMP-0030",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0030",
+      "name": "Incident Person 3",
+      "department": "Security",
+      "team": "Incident Response",
+      "email": "incident.response.3@atlascloud.example",
+      "manager_id": "EMP-0029"
+    }
+  },
+  {
+    "id": "EMP-0031",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0031",
+      "name": "Billing Person 1",
+      "department": "Finance",
+      "team": "Billing Ops",
+      "email": "billing.ops.1@atlascloud.example",
+      "manager_id": "EMP-0030"
+    }
+  },
+  {
+    "id": "EMP-0032",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0032",
+      "name": "Billing Person 2",
+      "department": "Finance",
+      "team": "Billing Ops",
+      "email": "billing.ops.2@atlascloud.example",
+      "manager_id": "EMP-0031"
+    }
+  },
+  {
+    "id": "EMP-0033",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0033",
+      "name": "Billing Person 3",
+      "department": "Finance",
+      "team": "Billing Ops",
+      "email": "billing.ops.3@atlascloud.example",
+      "manager_id": "EMP-0032"
+    }
+  },
+  {
+    "id": "EMP-0034",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0034",
+      "name": "Revenue Person 1",
+      "department": "Finance",
+      "team": "Revenue Ops",
+      "email": "revenue.ops.1@atlascloud.example",
+      "manager_id": "EMP-0033"
+    }
+  },
+  {
+    "id": "EMP-0035",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0035",
+      "name": "Revenue Person 2",
+      "department": "Finance",
+      "team": "Revenue Ops",
+      "email": "revenue.ops.2@atlascloud.example",
+      "manager_id": "EMP-0034"
+    }
+  },
+  {
+    "id": "EMP-0036",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0036",
+      "name": "Revenue Person 3",
+      "department": "Finance",
+      "team": "Revenue Ops",
+      "email": "revenue.ops.3@atlascloud.example",
+      "manager_id": "EMP-0035"
+    }
+  },
+  {
+    "id": "EMP-0037",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0037",
+      "name": "Enterprise Person 1",
+      "department": "Sales",
+      "team": "Enterprise Sales",
+      "email": "enterprise.sales.1@atlascloud.example",
+      "manager_id": "EMP-0036"
+    }
+  },
+  {
+    "id": "EMP-0038",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0038",
+      "name": "Enterprise Person 2",
+      "department": "Sales",
+      "team": "Enterprise Sales",
+      "email": "enterprise.sales.2@atlascloud.example",
+      "manager_id": "EMP-0037"
+    }
+  },
+  {
+    "id": "EMP-0039",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0039",
+      "name": "Enterprise Person 3",
+      "department": "Sales",
+      "team": "Enterprise Sales",
+      "email": "enterprise.sales.3@atlascloud.example",
+      "manager_id": "EMP-0038"
+    }
+  },
+  {
+    "id": "EMP-0040",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0040",
+      "name": "Solutions Person 1",
+      "department": "Sales",
+      "team": "Solutions Engineering",
+      "email": "solutions.engineering.1@atlascloud.example",
+      "manager_id": "EMP-0039"
+    }
+  },
+  {
+    "id": "EMP-0041",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0041",
+      "name": "Solutions Person 2",
+      "department": "Sales",
+      "team": "Solutions Engineering",
+      "email": "solutions.engineering.2@atlascloud.example",
+      "manager_id": "EMP-0040"
+    }
+  },
+  {
+    "id": "EMP-0042",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0042",
+      "name": "Solutions Person 3",
+      "department": "Sales",
+      "team": "Solutions Engineering",
+      "email": "solutions.engineering.3@atlascloud.example",
+      "manager_id": "EMP-0041"
+    }
+  },
+  {
+    "id": "EMP-0043",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0043",
+      "name": "Privacy Person 1",
+      "department": "Legal",
+      "team": "Privacy",
+      "email": "privacy.1@atlascloud.example",
+      "manager_id": "EMP-0042"
+    }
+  },
+  {
+    "id": "EMP-0044",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0044",
+      "name": "Privacy Person 2",
+      "department": "Legal",
+      "team": "Privacy",
+      "email": "privacy.2@atlascloud.example",
+      "manager_id": "EMP-0043"
+    }
+  },
+  {
+    "id": "EMP-0045",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0045",
+      "name": "Privacy Person 3",
+      "department": "Legal",
+      "team": "Privacy",
+      "email": "privacy.3@atlascloud.example",
+      "manager_id": "EMP-0044"
+    }
+  },
+  {
+    "id": "EMP-0046",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0046",
+      "name": "Commercial Person 1",
+      "department": "Legal",
+      "team": "Commercial Legal",
+      "email": "commercial.legal.1@atlascloud.example",
+      "manager_id": "EMP-0045"
+    }
+  },
+  {
+    "id": "EMP-0047",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0047",
+      "name": "Commercial Person 2",
+      "department": "Legal",
+      "team": "Commercial Legal",
+      "email": "commercial.legal.2@atlascloud.example",
+      "manager_id": "EMP-0046"
+    }
+  },
+  {
+    "id": "EMP-0048",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0048",
+      "name": "Commercial Person 3",
+      "department": "Legal",
+      "team": "Commercial Legal",
+      "email": "commercial.legal.3@atlascloud.example",
+      "manager_id": "EMP-0047"
+    }
+  },
+  {
+    "id": "EMP-0049",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0049",
+      "name": "Data Person 1",
+      "department": "Data Platform",
+      "team": "Data Engineering",
+      "email": "data.engineering.1@atlascloud.example",
+      "manager_id": "EMP-0048"
+    }
+  },
+  {
+    "id": "EMP-0050",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0050",
+      "name": "Data Person 2",
+      "department": "Data Platform",
+      "team": "Data Engineering",
+      "email": "data.engineering.2@atlascloud.example",
+      "manager_id": "EMP-0049"
+    }
+  },
+  {
+    "id": "EMP-0051",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0051",
+      "name": "Data Person 3",
+      "department": "Data Platform",
+      "team": "Data Engineering",
+      "email": "data.engineering.3@atlascloud.example",
+      "manager_id": "EMP-0050"
+    }
+  },
+  {
+    "id": "EMP-0052",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0052",
+      "name": "ML Person 1",
+      "department": "Data Platform",
+      "team": "ML Platform",
+      "email": "ml.platform.1@atlascloud.example",
+      "manager_id": "EMP-0051"
+    }
+  },
+  {
+    "id": "EMP-0053",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0053",
+      "name": "ML Person 2",
+      "department": "Data Platform",
+      "team": "ML Platform",
+      "email": "ml.platform.2@atlascloud.example",
+      "manager_id": "EMP-0052"
+    }
+  },
+  {
+    "id": "EMP-0054",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0054",
+      "name": "ML Person 3",
+      "department": "Data Platform",
+      "team": "ML Platform",
+      "email": "ml.platform.3@atlascloud.example",
+      "manager_id": "EMP-0053"
+    }
+  },
+  {
+    "id": "EMP-0055",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0055",
+      "name": "Core Person 1",
+      "department": "SRE",
+      "team": "Core SRE",
+      "email": "core.sre.1@atlascloud.example",
+      "manager_id": "EMP-0054"
+    }
+  },
+  {
+    "id": "EMP-0056",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0056",
+      "name": "Core Person 2",
+      "department": "SRE",
+      "team": "Core SRE",
+      "email": "core.sre.2@atlascloud.example",
+      "manager_id": "EMP-0055"
+    }
+  },
+  {
+    "id": "EMP-0057",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0057",
+      "name": "Core Person 3",
+      "department": "SRE",
+      "team": "Core SRE",
+      "email": "core.sre.3@atlascloud.example",
+      "manager_id": "EMP-0056"
+    }
+  },
+  {
+    "id": "EMP-0058",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0058",
+      "name": "Infra Person 1",
+      "department": "SRE",
+      "team": "Infra SRE",
+      "email": "infra.sre.1@atlascloud.example",
+      "manager_id": "EMP-0057"
+    }
+  },
+  {
+    "id": "EMP-0059",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0059",
+      "name": "Infra Person 2",
+      "department": "SRE",
+      "team": "Infra SRE",
+      "email": "infra.sre.2@atlascloud.example",
+      "manager_id": "EMP-0058"
+    }
+  },
+  {
+    "id": "EMP-0060",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0060",
+      "name": "Infra Person 3",
+      "department": "SRE",
+      "team": "Infra SRE",
+      "email": "infra.sre.3@atlascloud.example",
+      "manager_id": "EMP-0059"
+    }
+  },
+  {
+    "id": "EMP-0061",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0061",
+      "name": "Observability Person 1",
+      "department": "SRE",
+      "team": "Observability",
+      "email": "observability.1@atlascloud.example",
+      "manager_id": "EMP-0060"
+    }
+  },
+  {
+    "id": "EMP-0062",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0062",
+      "name": "Observability Person 2",
+      "department": "SRE",
+      "team": "Observability",
+      "email": "observability.2@atlascloud.example",
+      "manager_id": "EMP-0061"
+    }
+  },
+  {
+    "id": "EMP-0063",
+    "type": "Person",
+    "properties": {
+      "employee_id": "EMP-0063",
+      "name": "Observability Person 3",
+      "department": "SRE",
+      "team": "Observability",
+      "email": "observability.3@atlascloud.example",
+      "manager_id": "EMP-0062"
+    }
+  },
+  {
+    "id": "TEAM-PLATFORM_ENGINEERING",
+    "type": "Team",
+    "properties": {
+      "name": "Platform Engineering"
+    }
+  },
+  {
+    "id": "TEAM-IDENTITY_PLATFORM",
+    "type": "Team",
+    "properties": {
+      "name": "Identity Platform"
+    }
+  },
+  {
+    "id": "TEAM-API_PLATFORM",
+    "type": "Team",
+    "properties": {
+      "name": "API Platform"
+    }
+  },
+  {
+    "id": "TEAM-SEARCH_PLATFORM",
+    "type": "Team",
+    "properties": {
+      "name": "Search Platform"
+    }
+  },
+  {
+    "id": "TEAM-CUSTOMER_SUPPORT",
+    "type": "Team",
+    "properties": {
+      "name": "Customer Support"
+    }
+  },
+  {
+    "id": "TEAM-TECHNICAL_SUPPORT",
+    "type": "Team",
+    "properties": {
+      "name": "Technical Support"
+    }
+  },
+  {
+    "id": "TEAM-SUPPORT_OPS",
+    "type": "Team",
+    "properties": {
+      "name": "Support Ops"
+    }
+  },
+  {
+    "id": "TEAM-SECURITY_ENGINEERING",
+    "type": "Team",
+    "properties": {
+      "name": "Security Engineering"
+    }
+  },
+  {
+    "id": "TEAM-GRC",
+    "type": "Team",
+    "properties": {
+      "name": "GRC"
+    }
+  },
+  {
+    "id": "TEAM-INCIDENT_RESPONSE",
+    "type": "Team",
+    "properties": {
+      "name": "Incident Response"
+    }
+  },
+  {
+    "id": "TEAM-BILLING_OPS",
+    "type": "Team",
+    "properties": {
+      "name": "Billing Ops"
+    }
+  },
+  {
+    "id": "TEAM-REVENUE_OPS",
+    "type": "Team",
+    "properties": {
+      "name": "Revenue Ops"
+    }
+  },
+  {
+    "id": "TEAM-ENTERPRISE_SALES",
+    "type": "Team",
+    "properties": {
+      "name": "Enterprise Sales"
+    }
+  },
+  {
+    "id": "TEAM-SOLUTIONS_ENGINEERING",
+    "type": "Team",
+    "properties": {
+      "name": "Solutions Engineering"
+    }
+  },
+  {
+    "id": "TEAM-PRIVACY",
+    "type": "Team",
+    "properties": {
+      "name": "Privacy"
+    }
+  },
+  {
+    "id": "TEAM-COMMERCIAL_LEGAL",
+    "type": "Team",
+    "properties": {
+      "name": "Commercial Legal"
+    }
+  },
+  {
+    "id": "TEAM-DATA_ENGINEERING",
+    "type": "Team",
+    "properties": {
+      "name": "Data Engineering"
+    }
+  },
+  {
+    "id": "TEAM-ML_PLATFORM",
+    "type": "Team",
+    "properties": {
+      "name": "ML Platform"
+    }
+  },
+  {
+    "id": "TEAM-CORE_SRE",
+    "type": "Team",
+    "properties": {
+      "name": "Core SRE"
+    }
+  },
+  {
+    "id": "TEAM-INFRA_SRE",
+    "type": "Team",
+    "properties": {
+      "name": "Infra SRE"
+    }
+  },
+  {
+    "id": "TEAM-OBSERVABILITY",
+    "type": "Team",
+    "properties": {
+      "name": "Observability"
+    }
+  },
+  {
+    "id": "SVC-AUTH_SERVICE",
+    "type": "Service",
+    "properties": {
+      "name": "Auth Service",
+      "owner": "Identity Platform",
+      "depends_on": [
+        "Redis",
+        "Postgres",
+        "KMS"
+      ]
+    }
+  },
+  {
+    "id": "SVC-BILLING_SERVICE",
+    "type": "Service",
+    "properties": {
+      "name": "Billing Service",
+      "owner": "Billing Ops",
+      "depends_on": [
+        "Postgres",
+        "Kafka",
+        "Object Store"
+      ]
+    }
+  },
+  {
+    "id": "SVC-TICKETING_SERVICE",
+    "type": "Service",
+    "properties": {
+      "name": "Ticketing Service",
+      "owner": "Customer Support",
+      "depends_on": [
+        "Postgres",
+        "Search Index"
+      ]
+    }
+  },
+  {
+    "id": "SVC-SEARCH_SERVICE",
+    "type": "Service",
+    "properties": {
+      "name": "Search Service",
+      "owner": "Search Platform",
+      "depends_on": [
+        "OpenSearch",
+        "Vector Store",
+        "Kafka"
+      ]
+    }
+  },
+  {
+    "id": "SVC-NOTIFICATION_SERVICE",
+    "type": "Service",
+    "properties": {
+      "name": "Notification Service",
+      "owner": "Platform Engineering",
+      "depends_on": [
+        "Kafka",
+        "Email Provider",
+        "Redis"
+      ]
+    }
+  },
+  {
+    "id": "SVC-INCIDENT_CONSOLE",
+    "type": "Service",
+    "properties": {
+      "name": "Incident Console",
+      "owner": "Observability",
+      "depends_on": [
+        "Postgres",
+        "OpenSearch",
+        "Grafana"
+      ]
+    }
+  },
+  {
+    "id": "SVC-DOCS_PORTAL",
+    "type": "Service",
+    "properties": {
+      "name": "Docs Portal",
+      "owner": "Platform Engineering",
+      "depends_on": [
+        "Object Store",
+        "CDN",
+        "Search Index"
+      ]
+    }
+  },
+  {
+    "id": "SVC-GRAPH_QUERY_API",
+    "type": "Service",
+    "properties": {
+      "name": "Graph Query API",
+      "owner": "Data Engineering",
+      "depends_on": [
+        "Neo4j",
+        "Postgres",
+        "Redis"
+      ]
+    }
+  },
+  {
+    "id": "SVC-AUTH_SERVICE",
+    "type": "Service",
+    "properties": {
+      "name": "Auth Service",
+      "owner": "Identity Platform",
+      "depends_on": [
+        "Redis",
+        "Postgres",
+        "KMS"
+      ]
+    }
+  },
+  {
+    "id": "SVC-BILLING_SERVICE",
+    "type": "Service",
+    "properties": {
+      "name": "Billing Service",
+      "owner": "Billing Ops",
+      "depends_on": [
+        "Postgres",
+        "Kafka",
+        "Object Store"
+      ]
+    }
+  },
+  {
+    "id": "SVC-TICKETING_SERVICE",
+    "type": "Service",
+    "properties": {
+      "name": "Ticketing Service",
+      "owner": "Customer Support",
+      "depends_on": [
+        "Postgres",
+        "Search Index"
+      ]
+    }
+  },
+  {
+    "id": "SVC-SEARCH_SERVICE",
+    "type": "Service",
+    "properties": {
+      "name": "Search Service",
+      "owner": "Search Platform",
+      "depends_on": [
+        "OpenSearch",
+        "Vector Store",
+        "Kafka"
+      ]
+    }
+  },
+  {
+    "id": "SVC-NOTIFICATION_SERVICE",
+    "type": "Service",
+    "properties": {
+      "name": "Notification Service",
+      "owner": "Platform Engineering",
+      "depends_on": [
+        "Kafka",
+        "Email Provider",
+        "Redis"
+      ]
+    }
+  },
+  {
+    "id": "SVC-INCIDENT_CONSOLE",
+    "type": "Service",
+    "properties": {
+      "name": "Incident Console",
+      "owner": "Observability",
+      "depends_on": [
+        "Postgres",
+        "OpenSearch",
+        "Grafana"
+      ]
+    }
+  },
+  {
+    "id": "SVC-DOCS_PORTAL",
+    "type": "Service",
+    "properties": {
+      "name": "Docs Portal",
+      "owner": "Platform Engineering",
+      "depends_on": [
+        "Object Store",
+        "CDN",
+        "Search Index"
+      ]
+    }
+  },
+  {
+    "id": "SVC-GRAPH_QUERY_API",
+    "type": "Service",
+    "properties": {
+      "name": "Graph Query API",
+      "owner": "Data Engineering",
+      "depends_on": [
+        "Neo4j",
+        "Postgres",
+        "Redis"
+      ]
+    }
+  },
+  {
+    "id": "CUS-ACME_CORP",
+    "type": "Customer",
+    "properties": {
+      "name": "Acme Corp",
+      "plan": "Enterprise",
+      "region": "NA"
+    }
+  },
+  {
+    "id": "CUS-GLOBEX",
+    "type": "Customer",
+    "properties": {
+      "name": "Globex",
+      "plan": "Enterprise",
+      "region": "EU"
+    }
+  },
+  {
+    "id": "CUS-INITECH",
+    "type": "Customer",
+    "properties": {
+      "name": "Initech",
+      "plan": "Business",
+      "region": "APAC"
+    }
+  },
+  {
+    "id": "CUS-UMBRELLA_LABS",
+    "type": "Customer",
+    "properties": {
+      "name": "Umbrella Labs",
+      "plan": "Enterprise",
+      "region": "NA"
+    }
+  },
+  {
+    "id": "CUS-SOYLENT",
+    "type": "Customer",
+    "properties": {
+      "name": "Soylent",
+      "plan": "Startup",
+      "region": "EU"
+    }
+  },
+  {
+    "id": "CUS-STARK_INDUSTRIES",
+    "type": "Customer",
+    "properties": {
+      "name": "Stark Industries",
+      "plan": "Enterprise",
+      "region": "APAC"
+    }
+  },
+  {
+    "id": "SYS-REDIS",
+    "type": "System",
+    "properties": {
+      "name": "Redis"
+    }
+  },
+  {
+    "id": "SYS-POSTGRES",
+    "type": "System",
+    "properties": {
+      "name": "Postgres"
+    }
+  },
+  {
+    "id": "SYS-KMS",
+    "type": "System",
+    "properties": {
+      "name": "KMS"
+    }
+  },
+  {
+    "id": "SYS-POSTGRES",
+    "type": "System",
+    "properties": {
+      "name": "Postgres"
+    }
+  },
+  {
+    "id": "SYS-KAFKA",
+    "type": "System",
+    "properties": {
+      "name": "Kafka"
+    }
+  },
+  {
+    "id": "SYS-OBJECT_STORE",
+    "type": "System",
+    "properties": {
+      "name": "Object Store"
+    }
+  },
+  {
+    "id": "SYS-POSTGRES",
+    "type": "System",
+    "properties": {
+      "name": "Postgres"
+    }
+  },
+  {
+    "id": "SYS-SEARCH_INDEX",
+    "type": "System",
+    "properties": {
+      "name": "Search Index"
+    }
+  },
+  {
+    "id": "SYS-OPENSEARCH",
+    "type": "System",
+    "properties": {
+      "name": "OpenSearch"
+    }
+  },
+  {
+    "id": "SYS-VECTOR_STORE",
+    "type": "System",
+    "properties": {
+      "name": "Vector Store"
+    }
+  },
+  {
+    "id": "SYS-KAFKA",
+    "type": "System",
+    "properties": {
+      "name": "Kafka"
+    }
+  },
+  {
+    "id": "SYS-KAFKA",
+    "type": "System",
+    "properties": {
+      "name": "Kafka"
+    }
+  },
+  {
+    "id": "SYS-EMAIL_PROVIDER",
+    "type": "System",
+    "properties": {
+      "name": "Email Provider"
+    }
+  },
+  {
+    "id": "SYS-REDIS",
+    "type": "System",
+    "properties": {
+      "name": "Redis"
+    }
+  },
+  {
+    "id": "SYS-POSTGRES",
+    "type": "System",
+    "properties": {
+      "name": "Postgres"
+    }
+  },
+  {
+    "id": "SYS-OPENSEARCH",
+    "type": "System",
+    "properties": {
+      "name": "OpenSearch"
+    }
+  },
+  {
+    "id": "SYS-GRAFANA",
+    "type": "System",
+    "properties": {
+      "name": "Grafana"
+    }
+  },
+  {
+    "id": "SYS-OBJECT_STORE",
+    "type": "System",
+    "properties": {
+      "name": "Object Store"
+    }
+  },
+  {
+    "id": "SYS-CDN",
+    "type": "System",
+    "properties": {
+      "name": "CDN"
+    }
+  },
+  {
+    "id": "SYS-SEARCH_INDEX",
+    "type": "System",
+    "properties": {
+      "name": "Search Index"
+    }
+  },
+  {
+    "id": "SYS-NEO4J",
+    "type": "System",
+    "properties": {
+      "name": "Neo4j"
+    }
+  },
+  {
+    "id": "SYS-POSTGRES",
+    "type": "System",
+    "properties": {
+      "name": "Postgres"
+    }
+  },
+  {
+    "id": "SYS-REDIS",
+    "type": "System",
+    "properties": {
+      "name": "Redis"
+    }
+  }
+]

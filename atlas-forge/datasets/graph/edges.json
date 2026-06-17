@@ -1,0 +1,586 @@
+[
+  {
+    "source": null
+  },
+  {
+    "source": null
+  },
+  {
+    "source": null
+  },
+  {
+    "source": null
+  },
+  {
+    "source": null
+  },
+  {
+    "source": null
+  },
+  {
+    "source": null
+  },
+  {
+    "source": null
+  },
+  {
+    "source": "EMP-0001",
+    "type": "MEMBER_OF",
+    "target": "TEAM-PLATFORM_ENGINEERING"
+  },
+  {
+    "source": "EMP-0002",
+    "type": "MEMBER_OF",
+    "target": "TEAM-PLATFORM_ENGINEERING"
+  },
+  {
+    "source": "EMP-0003",
+    "type": "MEMBER_OF",
+    "target": "TEAM-PLATFORM_ENGINEERING"
+  },
+  {
+    "source": "EMP-0004",
+    "type": "MEMBER_OF",
+    "target": "TEAM-IDENTITY_PLATFORM"
+  },
+  {
+    "source": "EMP-0005",
+    "type": "MEMBER_OF",
+    "target": "TEAM-IDENTITY_PLATFORM"
+  },
+  {
+    "source": "EMP-0006",
+    "type": "MEMBER_OF",
+    "target": "TEAM-IDENTITY_PLATFORM"
+  },
+  {
+    "source": "EMP-0007",
+    "type": "MEMBER_OF",
+    "target": "TEAM-API_PLATFORM"
+  },
+  {
+    "source": "EMP-0008",
+    "type": "MEMBER_OF",
+    "target": "TEAM-API_PLATFORM"
+  },
+  {
+    "source": "EMP-0009",
+    "type": "MEMBER_OF",
+    "target": "TEAM-API_PLATFORM"
+  },
+  {
+    "source": "EMP-0010",
+    "type": "MEMBER_OF",
+    "target": "TEAM-SEARCH_PLATFORM"
+  },
+  {
+    "source": "EMP-0011",
+    "type": "MEMBER_OF",
+    "target": "TEAM-SEARCH_PLATFORM"
+  },
+  {
+    "source": "EMP-0012",
+    "type": "MEMBER_OF",
+    "target": "TEAM-SEARCH_PLATFORM"
+  },
+  {
+    "source": "EMP-0013",
+    "type": "MEMBER_OF",
+    "target": "TEAM-CUSTOMER_SUPPORT"
+  },
+  {
+    "source": "EMP-0014",
+    "type": "MEMBER_OF",
+    "target": "TEAM-CUSTOMER_SUPPORT"
+  },
+  {
+    "source": "EMP-0015",
+    "type": "MEMBER_OF",
+    "target": "TEAM-CUSTOMER_SUPPORT"
+  },
+  {
+    "source": "EMP-0016",
+    "type": "MEMBER_OF",
+    "target": "TEAM-TECHNICAL_SUPPORT"
+  },
+  {
+    "source": "EMP-0017",
+    "type": "MEMBER_OF",
+    "target": "TEAM-TECHNICAL_SUPPORT"
+  },
+  {
+    "source": "EMP-0018",
+    "type": "MEMBER_OF",
+    "target": "TEAM-TECHNICAL_SUPPORT"
+  },
+  {
+    "source": "EMP-0019",
+    "type": "MEMBER_OF",
+    "target": "TEAM-SUPPORT_OPS"
+  },
+  {
+    "source": "EMP-0020",
+    "type": "MEMBER_OF",
+    "target": "TEAM-SUPPORT_OPS"
+  },
+  {
+    "source": "EMP-0021",
+    "type": "MEMBER_OF",
+    "target": "TEAM-SUPPORT_OPS"
+  },
+  {
+    "source": "EMP-0022",
+    "type": "MEMBER_OF",
+    "target": "TEAM-SECURITY_ENGINEERING"
+  },
+  {
+    "source": "EMP-0023",
+    "type": "MEMBER_OF",
+    "target": "TEAM-SECURITY_ENGINEERING"
+  },
+  {
+    "source": "EMP-0024",
+    "type": "MEMBER_OF",
+    "target": "TEAM-SECURITY_ENGINEERING"
+  },
+  {
+    "source": "EMP-0025",
+    "type": "MEMBER_OF",
+    "target": "TEAM-GRC"
+  },
+  {
+    "source": "EMP-0026",
+    "type": "MEMBER_OF",
+    "target": "TEAM-GRC"
+  },
+  {
+    "source": "EMP-0027",
+    "type": "MEMBER_OF",
+    "target": "TEAM-GRC"
+  },
+  {
+    "source": "EMP-0028",
+    "type": "MEMBER_OF",
+    "target": "TEAM-INCIDENT_RESPONSE"
+  },
+  {
+    "source": "EMP-0029",
+    "type": "MEMBER_OF",
+    "target": "TEAM-INCIDENT_RESPONSE"
+  },
+  {
+    "source": "EMP-0030",
+    "type": "MEMBER_OF",
+    "target": "TEAM-INCIDENT_RESPONSE"
+  },
+  {
+    "source": "EMP-0031",
+    "type": "MEMBER_OF",
+    "target": "TEAM-BILLING_OPS"
+  },
+  {
+    "source": "EMP-0032",
+    "type": "MEMBER_OF",
+    "target": "TEAM-BILLING_OPS"
+  },
+  {
+    "source": "EMP-0033",
+    "type": "MEMBER_OF",
+    "target": "TEAM-BILLING_OPS"
+  },
+  {
+    "source": "EMP-0034",
+    "type": "MEMBER_OF",
+    "target": "TEAM-REVENUE_OPS"
+  },
+  {
+    "source": "EMP-0035",
+    "type": "MEMBER_OF",
+    "target": "TEAM-REVENUE_OPS"
+  },
+  {
+    "source": "EMP-0036",
+    "type": "MEMBER_OF",
+    "target": "TEAM-REVENUE_OPS"
+  },
+  {
+    "source": "EMP-0037",
+    "type": "MEMBER_OF",
+    "target": "TEAM-ENTERPRISE_SALES"
+  },
+  {
+    "source": "EMP-0038",
+    "type": "MEMBER_OF",
+    "target": "TEAM-ENTERPRISE_SALES"
+  },
+  {
+    "source": "EMP-0039",
+    "type": "MEMBER_OF",
+    "target": "TEAM-ENTERPRISE_SALES"
+  },
+  {
+    "source": "EMP-0040",
+    "type": "MEMBER_OF",
+    "target": "TEAM-SOLUTIONS_ENGINEERING"
+  },
+  {
+    "source": "EMP-0041",
+    "type": "MEMBER_OF",
+    "target": "TEAM-SOLUTIONS_ENGINEERING"
+  },
+  {
+    "source": "EMP-0042",
+    "type": "MEMBER_OF",
+    "target": "TEAM-SOLUTIONS_ENGINEERING"
+  },
+  {
+    "source": "EMP-0043",
+    "type": "MEMBER_OF",
+    "target": "TEAM-PRIVACY"
+  },
+  {
+    "source": "EMP-0044",
+    "type": "MEMBER_OF",
+    "target": "TEAM-PRIVACY"
+  },
+  {
+    "source": "EMP-0045",
+    "type": "MEMBER_OF",
+    "target": "TEAM-PRIVACY"
+  },
+  {
+    "source": "EMP-0046",
+    "type": "MEMBER_OF",
+    "target": "TEAM-COMMERCIAL_LEGAL"
+  },
+  {
+    "source": "EMP-0047",
+    "type": "MEMBER_OF",
+    "target": "TEAM-COMMERCIAL_LEGAL"
+  },
+  {
+    "source": "EMP-0048",
+    "type": "MEMBER_OF",
+    "target": "TEAM-COMMERCIAL_LEGAL"
+  },
+  {
+    "source": "EMP-0049",
+    "type": "MEMBER_OF",
+    "target": "TEAM-DATA_ENGINEERING"
+  },
+  {
+    "source": "EMP-0050",
+    "type": "MEMBER_OF",
+    "target": "TEAM-DATA_ENGINEERING"
+  },
+  {
+    "source": "EMP-0051",
+    "type": "MEMBER_OF",
+    "target": "TEAM-DATA_ENGINEERING"
+  },
+  {
+    "source": "EMP-0052",
+    "type": "MEMBER_OF",
+    "target": "TEAM-ML_PLATFORM"
+  },
+  {
+    "source": "EMP-0053",
+    "type": "MEMBER_OF",
+    "target": "TEAM-ML_PLATFORM"
+  },
+  {
+    "source": "EMP-0054",
+    "type": "MEMBER_OF",
+    "target": "TEAM-ML_PLATFORM"
+  },
+  {
+    "source": "EMP-0055",
+    "type": "MEMBER_OF",
+    "target": "TEAM-CORE_SRE"
+  },
+  {
+    "source": "EMP-0056",
+    "type": "MEMBER_OF",
+    "target": "TEAM-CORE_SRE"
+  },
+  {
+    "source": "EMP-0057",
+    "type": "MEMBER_OF",
+    "target": "TEAM-CORE_SRE"
+  },
+  {
+    "source": "EMP-0058",
+    "type": "MEMBER_OF",
+    "target": "TEAM-INFRA_SRE"
+  },
+  {
+    "source": "EMP-0059",
+    "type": "MEMBER_OF",
+    "target": "TEAM-INFRA_SRE"
+  },
+  {
+    "source": "EMP-0060",
+    "type": "MEMBER_OF",
+    "target": "TEAM-INFRA_SRE"
+  },
+  {
+    "source": "EMP-0061",
+    "type": "MEMBER_OF",
+    "target": "TEAM-OBSERVABILITY"
+  },
+  {
+    "source": "EMP-0062",
+    "type": "MEMBER_OF",
+    "target": "TEAM-OBSERVABILITY"
+  },
+  {
+    "source": "EMP-0063",
+    "type": "MEMBER_OF",
+    "target": "TEAM-OBSERVABILITY"
+  },
+  {
+    "source": "SVC-AUTH_SERVICE",
+    "type": "OWNED_BY",
+    "target": "TEAM-IDENTITY_PLATFORM"
+  },
+  {
+    "source": "SVC-AUTH_SERVICE",
+    "type": "DEPENDS_ON",
+    "target": "SYS-REDIS"
+  },
+  {
+    "source": "SVC-AUTH_SERVICE",
+    "type": "DEPENDS_ON",
+    "target": "SYS-POSTGRES"
+  },
+  {
+    "source": "SVC-AUTH_SERVICE",
+    "type": "DEPENDS_ON",
+    "target": "SYS-KMS"
+  },
+  {
+    "source": "SVC-BILLING_SERVICE",
+    "type": "OWNED_BY",
+    "target": "TEAM-BILLING_OPS"
+  },
+  {
+    "source": "SVC-BILLING_SERVICE",
+    "type": "DEPENDS_ON",
+    "target": "SYS-POSTGRES"
+  },
+  {
+    "source": "SVC-BILLING_SERVICE",
+    "type": "DEPENDS_ON",
+    "target": "SYS-KAFKA"
+  },
+  {
+    "source": "SVC-BILLING_SERVICE",
+    "type": "DEPENDS_ON",
+    "target": "SYS-OBJECT_STORE"
+  },
+  {
+    "source": "SVC-TICKETING_SERVICE",
+    "type": "OWNED_BY",
+    "target": "TEAM-CUSTOMER_SUPPORT"
+  },
+  {
+    "source": "SVC-TICKETING_SERVICE",
+    "type": "DEPENDS_ON",
+    "target": "SYS-POSTGRES"
+  },
+  {
+    "source": "SVC-TICKETING_SERVICE",
+    "type": "DEPENDS_ON",
+    "target": "SYS-SEARCH_INDEX"
+  },
+  {
+    "source": "SVC-SEARCH_SERVICE",
+    "type": "OWNED_BY",
+    "target": "TEAM-SEARCH_PLATFORM"
+  },
+  {
+    "source": "SVC-SEARCH_SERVICE",
+    "type": "DEPENDS_ON",
+    "target": "SYS-OPENSEARCH"
+  },
+  {
+    "source": "SVC-SEARCH_SERVICE",
+    "type": "DEPENDS_ON",
+    "target": "SYS-VECTOR_STORE"
+  },
+  {
+    "source": "SVC-SEARCH_SERVICE",
+    "type": "DEPENDS_ON",
+    "target": "SYS-KAFKA"
+  },
+  {
+    "source": "SVC-NOTIFICATION_SERVICE",
+    "type": "OWNED_BY",
+    "target": "TEAM-PLATFORM_ENGINEERING"
+  },
+  {
+    "source": "SVC-NOTIFICATION_SERVICE",
+    "type": "DEPENDS_ON",
+    "target": "SYS-KAFKA"
+  },
+  {
+    "source": "SVC-NOTIFICATION_SERVICE",
+    "type": "DEPENDS_ON",
+    "target": "SYS-EMAIL_PROVIDER"
+  },
+  {
+    "source": "SVC-NOTIFICATION_SERVICE",
+    "type": "DEPENDS_ON",
+    "target": "SYS-REDIS"
+  },
+  {
+    "source": "SVC-INCIDENT_CONSOLE",
+    "type": "OWNED_BY",
+    "target": "TEAM-OBSERVABILITY"
+  },
+  {
+    "source": "SVC-INCIDENT_CONSOLE",
+    "type": "DEPENDS_ON",
+    "target": "SYS-POSTGRES"
+  },
+  {
+    "source": "SVC-INCIDENT_CONSOLE",
+    "type": "DEPENDS_ON",
+    "target": "SYS-OPENSEARCH"
+  },
+  {
+    "source": "SVC-INCIDENT_CONSOLE",
+    "type": "DEPENDS_ON",
+    "target": "SYS-GRAFANA"
+  },
+  {
+    "source": "SVC-DOCS_PORTAL",
+    "type": "OWNED_BY",
+    "target": "TEAM-PLATFORM_ENGINEERING"
+  },
+  {
+    "source": "SVC-DOCS_PORTAL",
+    "type": "DEPENDS_ON",
+    "target": "SYS-OBJECT_STORE"
+  },
+  {
+    "source": "SVC-DOCS_PORTAL",
+    "type": "DEPENDS_ON",
+    "target": "SYS-CDN"
+  },
+  {
+    "source": "SVC-DOCS_PORTAL",
+    "type": "DEPENDS_ON",
+    "target": "SYS-SEARCH_INDEX"
+  },
+  {
+    "source": "SVC-GRAPH_QUERY_API",
+    "type": "OWNED_BY",
+    "target": "TEAM-DATA_ENGINEERING"
+  },
+  {
+    "source": "SVC-GRAPH_QUERY_API",
+    "type": "DEPENDS_ON",
+    "target": "SYS-NEO4J"
+  },
+  {
+    "source": "SVC-GRAPH_QUERY_API",
+    "type": "DEPENDS_ON",
+    "target": "SYS-POSTGRES"
+  },
+  {
+    "source": "SVC-GRAPH_QUERY_API",
+    "type": "DEPENDS_ON",
+    "target": "SYS-REDIS"
+  },
+  {
+    "source": "CUS-ACME_CORP",
+    "type": "USES",
+    "target": "SVC-BILLING_SERVICE"
+  },
+  {
+    "source": "CUS-ACME_CORP",
+    "type": "USES",
+    "target": "SVC-AUTH_SERVICE"
+  },
+  {
+    "source": "CUS-ACME_CORP",
+    "type": "USES",
+    "target": "SVC-INCIDENT_CONSOLE"
+  },
+  {
+    "source": "CUS-GLOBEX",
+    "type": "USES",
+    "target": "SVC-NOTIFICATION_SERVICE"
+  },
+  {
+    "source": "CUS-GLOBEX",
+    "type": "USES",
+    "target": "SVC-BILLING_SERVICE"
+  },
+  {
+    "source": "CUS-GLOBEX",
+    "type": "USES",
+    "target": "SVC-DOCS_PORTAL"
+  },
+  {
+    "source": "CUS-INITECH",
+    "type": "USES",
+    "target": "SVC-TICKETING_SERVICE"
+  },
+  {
+    "source": "CUS-INITECH",
+    "type": "USES",
+    "target": "SVC-INCIDENT_CONSOLE"
+  },
+  {
+    "source": "CUS-INITECH",
+    "type": "USES",
+    "target": "SVC-AUTH_SERVICE"
+  },
+  {
+    "source": "CUS-UMBRELLA_LABS",
+    "type": "USES",
+    "target": "SVC-BILLING_SERVICE"
+  },
+  {
+    "source": "CUS-UMBRELLA_LABS",
+    "type": "USES",
+    "target": "SVC-NOTIFICATION_SERVICE"
+  },
+  {
+    "source": "CUS-UMBRELLA_LABS",
+    "type": "USES",
+    "target": "SVC-SEARCH_SERVICE"
+  },
+  {
+    "source": "CUS-SOYLENT",
+    "type": "USES",
+    "target": "SVC-AUTH_SERVICE"
+  },
+  {
+    "source": "CUS-SOYLENT",
+    "type": "USES",
+    "target": "SVC-GRAPH_QUERY_API"
+  },
+  {
+    "source": "CUS-SOYLENT",
+    "type": "USES",
+    "target": "SVC-DOCS_PORTAL"
+  },
+  {
+    "source": "CUS-STARK_INDUSTRIES",
+    "type": "USES",
+    "target": "SVC-SEARCH_SERVICE"
+  },
+  {
+    "source": "CUS-STARK_INDUSTRIES",
+    "type": "USES",
+    "target": "SVC-BILLING_SERVICE"
+  },
+  {
+    "source": "CUS-STARK_INDUSTRIES",
+    "type": "USES",
+    "target": "SVC-NOTIFICATION_SERVICE"
+  }
+]

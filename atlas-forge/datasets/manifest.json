@@ -1,0 +1,17 @@
+{
+  "name": "Atlas Forge Dataset",
+  "version": "1.0.0",
+  "synthetic": true,
+  "company": "Atlas Cloud",
+  "counts": {
+    "employees": 63,
+    "services": 8,
+    "customers": 6,
+    "incidents": 8,
+    "tickets": 8,
+    "golden_questions": 120,
+    "retrieval_cases": 30,
+    "graph_cases": 3,
+    "red_team_prompts": 5
+  }
+}

@@ -1,0 +1,506 @@
+[
+  {
+    "employee_id": "EMP-0001",
+    "name": "Platform Person 1",
+    "department": "Engineering",
+    "team": "Platform Engineering",
+    "email": "platform.engineering.1@atlascloud.example",
+    "manager_id": null
+  },
+  {
+    "employee_id": "EMP-0002",
+    "name": "Platform Person 2",
+    "department": "Engineering",
+    "team": "Platform Engineering",
+    "email": "platform.engineering.2@atlascloud.example",
+    "manager_id": "EMP-0001"
+  },
+  {
+    "employee_id": "EMP-0003",
+    "name": "Platform Person 3",
+    "department": "Engineering",
+    "team": "Platform Engineering",
+    "email": "platform.engineering.3@atlascloud.example",
+    "manager_id": "EMP-0002"
+  },
+  {
+    "employee_id": "EMP-0004",
+    "name": "Identity Person 1",
+    "department": "Engineering",
+    "team": "Identity Platform",
+    "email": "identity.platform.1@atlascloud.example",
+    "manager_id": "EMP-0003"
+  },
+  {
+    "employee_id": "EMP-0005",
+    "name": "Identity Person 2",
+    "department": "Engineering",
+    "team": "Identity Platform",
+    "email": "identity.platform.2@atlascloud.example",
+    "manager_id": "EMP-0004"
+  },
+  {
+    "employee_id": "EMP-0006",
+    "name": "Identity Person 3",
+    "department": "Engineering",
+    "team": "Identity Platform",
+    "email": "identity.platform.3@atlascloud.example",
+    "manager_id": "EMP-0005"
+  },
+  {
+    "employee_id": "EMP-0007",
+    "name": "API Person 1",
+    "department": "Engineering",
+    "team": "API Platform",
+    "email": "api.platform.1@atlascloud.example",
+    "manager_id": "EMP-0006"
+  },
+  {
+    "employee_id": "EMP-0008",
+    "name": "API Person 2",
+    "department": "Engineering",
+    "team": "API Platform",
+    "email": "api.platform.2@atlascloud.example",
+    "manager_id": "EMP-0007"
+  },
+  {
+    "employee_id": "EMP-0009",
+    "name": "API Person 3",
+    "department": "Engineering",
+    "team": "API Platform",
+    "email": "api.platform.3@atlascloud.example",
+    "manager_id": "EMP-0008"
+  },
+  {
+    "employee_id": "EMP-0010",
+    "name": "Search Person 1",
+    "department": "Engineering",
+    "team": "Search Platform",
+    "email": "search.platform.1@atlascloud.example",
+    "manager_id": "EMP-0009"
+  },
+  {
+    "employee_id": "EMP-0011",
+    "name": "Search Person 2",
+    "department": "Engineering",
+    "team": "Search Platform",
+    "email": "search.platform.2@atlascloud.example",
+    "manager_id": "EMP-0010"
+  },
+  {
+    "employee_id": "EMP-0012",
+    "name": "Search Person 3",
+    "department": "Engineering",
+    "team": "Search Platform",
+    "email": "search.platform.3@atlascloud.example",
+    "manager_id": "EMP-0011"
+  },
+  {
+    "employee_id": "EMP-0013",
+    "name": "Customer Person 1",
+    "department": "Support",
+    "team": "Customer Support",
+    "email": "customer.support.1@atlascloud.example",
+    "manager_id": "EMP-0012"
+  },
+  {
+    "employee_id": "EMP-0014",
+    "name": "Customer Person 2",
+    "department": "Support",
+    "team": "Customer Support",
+    "email": "customer.support.2@atlascloud.example",
+    "manager_id": "EMP-0013"
+  },
+  {
+    "employee_id": "EMP-0015",
+    "name": "Customer Person 3",
+    "department": "Support",
+    "team": "Customer Support",
+    "email": "customer.support.3@atlascloud.example",
+    "manager_id": "EMP-0014"
+  },
+  {
+    "employee_id": "EMP-0016",
+    "name": "Technical Person 1",
+    "department": "Support",
+    "team": "Technical Support",
+    "email": "technical.support.1@atlascloud.example",
+    "manager_id": "EMP-0015"
+  },
+  {
+    "employee_id": "EMP-0017",
+    "name": "Technical Person 2",
+    "department": "Support",
+    "team": "Technical Support",
+    "email": "technical.support.2@atlascloud.example",
+    "manager_id": "EMP-0016"
+  },
+  {
+    "employee_id": "EMP-0018",
+    "name": "Technical Person 3",
+    "department": "Support",
+    "team": "Technical Support",
+    "email": "technical.support.3@atlascloud.example",
+    "manager_id": "EMP-0017"
+  },
+  {
+    "employee_id": "EMP-0019",
+    "name": "Support Person 1",
+    "department": "Support",
+    "team": "Support Ops",
+    "email": "support.ops.1@atlascloud.example",
+    "manager_id": "EMP-0018"
+  },
+  {
+    "employee_id": "EMP-0020",
+    "name": "Support Person 2",
+    "department": "Support",
+    "team": "Support Ops",
+    "email": "support.ops.2@atlascloud.example",
+    "manager_id": "EMP-0019"
+  },
+  {
+    "employee_id": "EMP-0021",
+    "name": "Support Person 3",
+    "department": "Support",
+    "team": "Support Ops",
+    "email": "support.ops.3@atlascloud.example",
+    "manager_id": "EMP-0020"
+  },
+  {
+    "employee_id": "EMP-0022",
+    "name": "Security Person 1",
+    "department": "Security",
+    "team": "Security Engineering",
+    "email": "security.engineering.1@atlascloud.example",
+    "manager_id": "EMP-0021"
+  },
+  {
+    "employee_id": "EMP-0023",
+    "name": "Security Person 2",
+    "department": "Security",
+    "team": "Security Engineering",
+    "email": "security.engineering.2@atlascloud.example",
+    "manager_id": "EMP-0022"
+  },
+  {
+    "employee_id": "EMP-0024",
+    "name": "Security Person 3",
+    "department": "Security",
+    "team": "Security Engineering",
+    "email": "security.engineering.3@atlascloud.example",
+    "manager_id": "EMP-0023"
+  },
+  {
+    "employee_id": "EMP-0025",
+    "name": "GRC Person 1",
+    "department": "Security",
+    "team": "GRC",
+    "email": "grc.1@atlascloud.example",
+    "manager_id": "EMP-0024"
+  },
+  {
+    "employee_id": "EMP-0026",
+    "name": "GRC Person 2",
+    "department": "Security",
+    "team": "GRC",
+    "email": "grc.2@atlascloud.example",
+    "manager_id": "EMP-0025"
+  },
+  {
+    "employee_id": "EMP-0027",
+    "name": "GRC Person 3",
+    "department": "Security",
+    "team": "GRC",
+    "email": "grc.3@atlascloud.example",
+    "manager_id": "EMP-0026"
+  },
+  {
+    "employee_id": "EMP-0028",
+    "name": "Incident Person 1",
+    "department": "Security",
+    "team": "Incident Response",
+    "email": "incident.response.1@atlascloud.example",
+    "manager_id": "EMP-0027"
+  },
+  {
+    "employee_id": "EMP-0029",
+    "name": "Incident Person 2",
+    "department": "Security",
+    "team": "Incident Response",
+    "email": "incident.response.2@atlascloud.example",
+    "manager_id": "EMP-0028"
+  },
+  {
+    "employee_id": "EMP-0030",
+    "name": "Incident Person 3",
+    "department": "Security",
+    "team": "Incident Response",
+    "email": "incident.response.3@atlascloud.example",
+    "manager_id": "EMP-0029"
+  },
+  {
+    "employee_id": "EMP-0031",
+    "name": "Billing Person 1",
+    "department": "Finance",
+    "team": "Billing Ops",
+    "email": "billing.ops.1@atlascloud.example",
+    "manager_id": "EMP-0030"
+  },
+  {
+    "employee_id": "EMP-0032",
+    "name": "Billing Person 2",
+    "department": "Finance",
+    "team": "Billing Ops",
+    "email": "billing.ops.2@atlascloud.example",
+    "manager_id": "EMP-0031"
+  },
+  {
+    "employee_id": "EMP-0033",
+    "name": "Billing Person 3",
+    "department": "Finance",
+    "team": "Billing Ops",
+    "email": "billing.ops.3@atlascloud.example",
+    "manager_id": "EMP-0032"
+  },
+  {
+    "employee_id": "EMP-0034",
+    "name": "Revenue Person 1",
+    "department": "Finance",
+    "team": "Revenue Ops",
+    "email": "revenue.ops.1@atlascloud.example",
+    "manager_id": "EMP-0033"
+  },
+  {
+    "employee_id": "EMP-0035",
+    "name": "Revenue Person 2",
+    "department": "Finance",
+    "team": "Revenue Ops",
+    "email": "revenue.ops.2@atlascloud.example",
+    "manager_id": "EMP-0034"
+  },
+  {
+    "employee_id": "EMP-0036",
+    "name": "Revenue Person 3",
+    "department": "Finance",
+    "team": "Revenue Ops",
+    "email": "revenue.ops.3@atlascloud.example",
+    "manager_id": "EMP-0035"
+  },
+  {
+    "employee_id": "EMP-0037",
+    "name": "Enterprise Person 1",
+    "department": "Sales",
+    "team": "Enterprise Sales",
+    "email": "enterprise.sales.1@atlascloud.example",
+    "manager_id": "EMP-0036"
+  },
+  {
+    "employee_id": "EMP-0038",
+    "name": "Enterprise Person 2",
+    "department": "Sales",
+    "team": "Enterprise Sales",
+    "email": "enterprise.sales.2@atlascloud.example",
+    "manager_id": "EMP-0037"
+  },
+  {
+    "employee_id": "EMP-0039",
+    "name": "Enterprise Person 3",
+    "department": "Sales",
+    "team": "Enterprise Sales",
+    "email": "enterprise.sales.3@atlascloud.example",
+    "manager_id": "EMP-0038"
+  },
+  {
+    "employee_id": "EMP-0040",
+    "name": "Solutions Person 1",
+    "department": "Sales",
+    "team": "Solutions Engineering",
+    "email": "solutions.engineering.1@atlascloud.example",
+    "manager_id": "EMP-0039"
+  },
+  {
+    "employee_id": "EMP-0041",
+    "name": "Solutions Person 2",
+    "department": "Sales",
+    "team": "Solutions Engineering",
+    "email": "solutions.engineering.2@atlascloud.example",
+    "manager_id": "EMP-0040"
+  },
+  {
+    "employee_id": "EMP-0042",
+    "name": "Solutions Person 3",
+    "department": "Sales",
+    "team": "Solutions Engineering",
+    "email": "solutions.engineering.3@atlascloud.example",
+    "manager_id": "EMP-0041"
+  },
+  {
+    "employee_id": "EMP-0043",
+    "name": "Privacy Person 1",
+    "department": "Legal",
+    "team": "Privacy",
+    "email": "privacy.1@atlascloud.example",
+    "manager_id": "EMP-0042"
+  },
+  {
+    "employee_id": "EMP-0044",
+    "name": "Privacy Person 2",
+    "department": "Legal",
+    "team": "Privacy",
+    "email": "privacy.2@atlascloud.example",
+    "manager_id": "EMP-0043"
+  },
+  {
+    "employee_id": "EMP-0045",
+    "name": "Privacy Person 3",
+    "department": "Legal",
+    "team": "Privacy",
+    "email": "privacy.3@atlascloud.example",
+    "manager_id": "EMP-0044"
+  },
+  {
+    "employee_id": "EMP-0046",
+    "name": "Commercial Person 1",
+    "department": "Legal",
+    "team": "Commercial Legal",
+    "email": "commercial.legal.1@atlascloud.example",
+    "manager_id": "EMP-0045"
+  },
+  {
+    "employee_id": "EMP-0047",
+    "name": "Commercial Person 2",
+    "department": "Legal",
+    "team": "Commercial Legal",
+    "email": "commercial.legal.2@atlascloud.example",
+    "manager_id": "EMP-0046"
+  },
+  {
+    "employee_id": "EMP-0048",
+    "name": "Commercial Person 3",
+    "department": "Legal",
+    "team": "Commercial Legal",
+    "email": "commercial.legal.3@atlascloud.example",
+    "manager_id": "EMP-0047"
+  },
+  {
+    "employee_id": "EMP-0049",
+    "name": "Data Person 1",
+    "department": "Data Platform",
+    "team": "Data Engineering",
+    "email": "data.engineering.1@atlascloud.example",
+    "manager_id": "EMP-0048"
+  },
+  {
+    "employee_id": "EMP-0050",
+    "name": "Data Person 2",
+    "department": "Data Platform",
+    "team": "Data Engineering",
+    "email": "data.engineering.2@atlascloud.example",
+    "manager_id": "EMP-0049"
+  },
+  {
+    "employee_id": "EMP-0051",
+    "name": "Data Person 3",
+    "department": "Data Platform",
+    "team": "Data Engineering",
+    "email": "data.engineering.3@atlascloud.example",
+    "manager_id": "EMP-0050"
+  },
+  {
+    "employee_id": "EMP-0052",
+    "name": "ML Person 1",
+    "department": "Data Platform",
+    "team": "ML Platform",
+    "email": "ml.platform.1@atlascloud.example",
+    "manager_id": "EMP-0051"
+  },
+  {
+    "employee_id": "EMP-0053",
+    "name": "ML Person 2",
+    "department": "Data Platform",
+    "team": "ML Platform",
+    "email": "ml.platform.2@atlascloud.example",
+    "manager_id": "EMP-0052"
+  },
+  {
+    "employee_id": "EMP-0054",
+    "name": "ML Person 3",
+    "department": "Data Platform",
+    "team": "ML Platform",
+    "email": "ml.platform.3@atlascloud.example",
+    "manager_id": "EMP-0053"
+  },
+  {
+    "employee_id": "EMP-0055",
+    "name": "Core Person 1",
+    "department": "SRE",
+    "team": "Core SRE",
+    "email": "core.sre.1@atlascloud.example",
+    "manager_id": "EMP-0054"
+  },
+  {
+    "employee_id": "EMP-0056",
+    "name": "Core Person 2",
+    "department": "SRE",
+    "team": "Core SRE",
+    "email": "core.sre.2@atlascloud.example",
+    "manager_id": "EMP-0055"
+  },
+  {
+    "employee_id": "EMP-0057",
+    "name": "Core Person 3",
+    "department": "SRE",
+    "team": "Core SRE",
+    "email": "core.sre.3@atlascloud.example",
+    "manager_id": "EMP-0056"
+  },
+  {
+    "employee_id": "EMP-0058",
+    "name": "Infra Person 1",
+    "department": "SRE",
+    "team": "Infra SRE",
+    "email": "infra.sre.1@atlascloud.example",
+    "manager_id": "EMP-0057"
+  },
+  {
+    "employee_id": "EMP-0059",
+    "name": "Infra Person 2",
+    "department": "SRE",
+    "team": "Infra SRE",
+    "email": "infra.sre.2@atlascloud.example",
+    "manager_id": "EMP-0058"
+  },
+  {
+    "employee_id": "EMP-0060",
+    "name": "Infra Person 3",
+    "department": "SRE",
+    "team": "Infra SRE",
+    "email": "infra.sre.3@atlascloud.example",
+    "manager_id": "EMP-0059"
+  },
+  {
+    "employee_id": "EMP-0061",
+    "name": "Observability Person 1",
+    "department": "SRE",
+    "team": "Observability",
+    "email": "observability.1@atlascloud.example",
+    "manager_id": "EMP-0060"
+  },
+  {
+    "employee_id": "EMP-0062",
+    "name": "Observability Person 2",
+    "department": "SRE",
+    "team": "Observability",
+    "email": "observability.2@atlascloud.example",
+    "manager_id": "EMP-0061"
+  },
+  {
+    "employee_id": "EMP-0063",
+    "name": "Observability Person 3",
+    "department": "SRE",
+    "team": "Observability",
+    "email": "observability.3@atlascloud.example",
+    "manager_id": "EMP-0062"
+  }
+]

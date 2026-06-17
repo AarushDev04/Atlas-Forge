@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# uv
+uv.lock
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb checkpoints
+
+# Data & models
+datasets/wiki/*.json
+datasets/incidents/*.json
+datasets/support_tickets/*.json
+datasets/product_docs/*.json
+datasets/runbooks/*.json
+*.bin
+*.safetensors
+models/
+
+# Docker
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Node (web UI)
+apps/web/node_modules/
+apps/web/dist/
+apps/web/.vite/
+
+# Secrets
+*.pem
+*.key
+secrets/

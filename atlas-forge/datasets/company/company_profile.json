@@ -1,0 +1,98 @@
+{
+  "company": "Atlas Cloud",
+  "departments": [
+    "Engineering",
+    "Support",
+    "Security",
+    "Finance",
+    "Sales",
+    "Legal",
+    "Data Platform",
+    "SRE"
+  ],
+  "teams": {
+    "Engineering": [
+      "Platform Engineering",
+      "Identity Platform",
+      "API Platform",
+      "Search Platform"
+    ],
+    "Support": [
+      "Customer Support",
+      "Technical Support",
+      "Support Ops"
+    ],
+    "Security": [
+      "Security Engineering",
+      "GRC",
+      "Incident Response"
+    ],
+    "Finance": [
+      "Billing Ops",
+      "Revenue Ops"
+    ],
+    "Sales": [
+      "Enterprise Sales",
+      "Solutions Engineering"
+    ],
+    "Legal": [
+      "Privacy",
+      "Commercial Legal"
+    ],
+    "Data Platform": [
+      "Data Engineering",
+      "ML Platform"
+    ],
+    "SRE": [
+      "Core SRE",
+      "Infra SRE",
+      "Observability"
+    ]
+  },
+  "customers": [
+    {
+      "name": "Acme Corp",
+      "plan": "Enterprise",
+      "region": "NA"
+    },
+    {
+      "name": "Globex",
+      "plan": "Enterprise",
+      "region": "EU"
+    },
+    {
+      "name": "Initech",
+      "plan": "Business",
+      "region": "APAC"
+    },
+    {
+      "name": "Umbrella Labs",
+      "plan": "Enterprise",
+      "region": "NA"
+    },
+    {
+      "name": "Soylent",
+      "plan": "Startup",
+      "region": "EU"
+    },
+    {
+      "name": "Stark Industries",
+      "plan": "Enterprise",
+      "region": "APAC"
+    }
+  ],
+  "systems": [
+    "Redis",
+    "Postgres",
+    "Kafka",
+    "OpenSearch",
+    "Vector Store",
+    "Neo4j",
+    "KMS",
+    "CDN",
+    "Object Store",
+    "Grafana",
+    "Email Provider",
+    "Search Index"
+  ]
+}

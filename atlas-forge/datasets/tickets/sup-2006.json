@@ -1,0 +1,10 @@
+{
+  "ticket_id": "SUP-2006",
+  "customer": "Stark Industries",
+  "service": "Docs Portal",
+  "issue": "Search does not surface the newest runbook.",
+  "priority": "Medium",
+  "status": "resolved",
+  "assigned_team": "Platform Engineering",
+  "resolution_hint": "Rebuild search index and verify object store sync."
+}

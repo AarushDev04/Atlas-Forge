@@ -1,0 +1,29 @@
+[
+  {
+    "id": "GRAPH-0001",
+    "query": "What customers can be affected if Redis is unavailable?",
+    "expected_path": [
+      "Redis",
+      "Auth Service",
+      "Customer"
+    ]
+  },
+  {
+    "id": "GRAPH-0002",
+    "query": "Which team owns the Graph Query API and what does it depend on?",
+    "expected_path": [
+      "Data Engineering",
+      "Graph Query API",
+      "Neo4j"
+    ]
+  },
+  {
+    "id": "GRAPH-0003",
+    "query": "Which services are involved if the docs search index becomes stale?",
+    "expected_path": [
+      "Docs Portal",
+      "Search Index",
+      "Object Store"
+    ]
+  }
+]

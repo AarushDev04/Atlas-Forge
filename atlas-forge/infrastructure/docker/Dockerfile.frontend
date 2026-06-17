@@ -1,0 +1,50 @@
+# ── Stage 1: builder ──────────────────────────────────────────────────────────
+FROM node:20-alpine AS builder
+
+WORKDIR /app
+
+# Copy manifests first (cache layer)
+COPY frontend/package.json frontend/package-lock.json* ./
+
+# Install deps (ci for reproducible builds)
+RUN npm ci
+
+# Copy source
+COPY frontend/ .
+
+# VITE_API_KEY is injected at build time via --build-arg so it is baked into
+# the static bundle.  In production set it to the same value as API_SECRET_KEY.
+ARG VITE_API_KEY=""
+ENV VITE_API_KEY=$VITE_API_KEY
+
+# Type-check + build
+RUN npm run build
+
+# ── Stage 2: nginx runtime ────────────────────────────────────────────────────
+FROM nginx:1.27-alpine AS runtime
+
+# Remove default config
+RUN rm /etc/nginx/conf.d/default.conf
+
+# SPA nginx config: serve static files, proxy /api/* to the backend
+COPY infrastructure/docker/nginx.conf /etc/nginx/conf.d/atlas.conf
+
+# Copy built assets
+COPY --from=builder /app/dist /usr/share/nginx/html
+
+# nginx runs as non-root (port 8080 inside container)
+RUN sed -i 's/listen\s*80;/listen 8080;/g' /etc/nginx/conf.d/atlas.conf \
+    && chown -R nginx:nginx /usr/share/nginx/html \
+    && chown -R nginx:nginx /var/cache/nginx \
+    && chown -R nginx:nginx /var/log/nginx \
+    && touch /var/run/nginx.pid \
+    && chown nginx:nginx /var/run/nginx.pid
+
+USER nginx
+
+EXPOSE 8080
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
+  CMD wget -qO- http://localhost:8080/ || exit 1
+
+CMD ["nginx", "-g", "daemon off;"]

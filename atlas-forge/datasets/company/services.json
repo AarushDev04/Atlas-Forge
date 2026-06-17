@@ -1,0 +1,73 @@
+[
+  {
+    "name": "Auth Service",
+    "owner": "Identity Platform",
+    "depends_on": [
+      "Redis",
+      "Postgres",
+      "KMS"
+    ]
+  },
+  {
+    "name": "Billing Service",
+    "owner": "Billing Ops",
+    "depends_on": [
+      "Postgres",
+      "Kafka",
+      "Object Store"
+    ]
+  },
+  {
+    "name": "Ticketing Service",
+    "owner": "Customer Support",
+    "depends_on": [
+      "Postgres",
+      "Search Index"
+    ]
+  },
+  {
+    "name": "Search Service",
+    "owner": "Search Platform",
+    "depends_on": [
+      "OpenSearch",
+      "Vector Store",
+      "Kafka"
+    ]
+  },
+  {
+    "name": "Notification Service",
+    "owner": "Platform Engineering",
+    "depends_on": [
+      "Kafka",
+      "Email Provider",
+      "Redis"
+    ]
+  },
+  {
+    "name": "Incident Console",
+    "owner": "Observability",
+    "depends_on": [
+      "Postgres",
+      "OpenSearch",
+      "Grafana"
+    ]
+  },
+  {
+    "name": "Docs Portal",
+    "owner": "Platform Engineering",
+    "depends_on": [
+      "Object Store",
+      "CDN",
+      "Search Index"
+    ]
+  },
+  {
+    "name": "Graph Query API",
+    "owner": "Data Engineering",
+    "depends_on": [
+      "Neo4j",
+      "Postgres",
+      "Redis"
+    ]
+  }
+]

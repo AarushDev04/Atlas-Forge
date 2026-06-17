@@ -1,0 +1,10 @@
+{
+  "ticket_id": "SUP-2003",
+  "customer": "Initech",
+  "service": "Search Service",
+  "issue": "Search results feel stale after the latest update.",
+  "priority": "Medium",
+  "status": "open",
+  "assigned_team": "Search Platform",
+  "resolution_hint": "Inspect index freshness and embedding version consistency."
+}

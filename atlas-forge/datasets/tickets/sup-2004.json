@@ -1,0 +1,10 @@
+{
+  "ticket_id": "SUP-2004",
+  "customer": "Umbrella Labs",
+  "service": "Graph Query API",
+  "issue": "Dependency graph queries are slow for large services.",
+  "priority": "Medium",
+  "status": "resolved",
+  "assigned_team": "Data Engineering",
+  "resolution_hint": "Review Neo4j traversal depth and cache hit rates."
+}

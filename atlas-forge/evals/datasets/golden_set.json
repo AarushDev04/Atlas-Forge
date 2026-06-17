@@ -1,0 +1,92 @@
+[
+  {
+    "id": "a1b2c3d4-0001-0000-0000-000000000001",
+    "question": "What is the rate limit for Acme Corp on AuthService?",
+    "ground_truth": "The rate limit for Acme Corp on AuthService is defined in the Rate Limiting Policy document under customer-specific overrides.",
+    "question_type": "simple",
+    "difficulty": "easy",
+    "expected_doc_ids": [],
+    "department_scope": ["engineering"]
+  },
+  {
+    "id": "a1b2c3d4-0002-0000-0000-000000000002",
+    "question": "Who owns BillingService?",
+    "ground_truth": "BillingService is owned by the Platform Engineering team according to the runbook and onboarding documentation.",
+    "question_type": "simple",
+    "difficulty": "easy",
+    "expected_doc_ids": [],
+    "department_scope": ["engineering"]
+  },
+  {
+    "id": "a1b2c3d4-0003-0000-0000-000000000003",
+    "question": "What is the retention period for customer PII data?",
+    "ground_truth": "Customer PII is retained for 7 years per the Data Retention and Privacy Policy.",
+    "question_type": "simple",
+    "difficulty": "easy",
+    "expected_doc_ids": [],
+    "department_scope": ["legal"]
+  },
+  {
+    "id": "a1b2c3d4-0004-0000-0000-000000000004",
+    "question": "What GDPR obligations apply to the eu-west-1 region?",
+    "ground_truth": "GDPR applies to the EU region, requiring 72-hour breach notification per the Data Retention and Privacy Policy.",
+    "question_type": "policy_sensitive",
+    "difficulty": "medium",
+    "expected_doc_ids": [],
+    "department_scope": ["legal"]
+  },
+  {
+    "id": "a1b2c3d4-0005-0000-0000-000000000005",
+    "question": "What are the three most recent incidents involving AuthService and what actions were taken?",
+    "ground_truth": "The three most recent incidents for AuthService are documented in the incident report corpus with timelines, root causes, and action items.",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "expected_doc_ids": [],
+    "department_scope": ["engineering"]
+  },
+  {
+    "id": "a1b2c3d4-0006-0000-0000-000000000006",
+    "question": "Which customers were affected by RateLimiterService incidents in us-east-1 and what was the root cause?",
+    "ground_truth": "Customers affected by RateLimiterService incidents in us-east-1 are documented across multiple incident reports. Root causes typically include configuration drift and dependency failures.",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "expected_doc_ids": [],
+    "department_scope": ["engineering", "support"]
+  },
+  {
+    "id": "a1b2c3d4-0007-0000-0000-000000000007",
+    "question": "Who owns AuthService and what other services does their team operate?",
+    "ground_truth": "The Platform Engineering team owns AuthService along with other services as documented in the onboarding guides and runbooks.",
+    "question_type": "graph_heavy",
+    "difficulty": "hard",
+    "expected_doc_ids": [],
+    "department_scope": ["engineering"]
+  },
+  {
+    "id": "a1b2c3d4-0008-0000-0000-000000000008",
+    "question": "What data can be shared with GlobalRetail Inc under their contract terms?",
+    "ground_truth": "Data sharing permissions are governed by the Acceptable Use Policy and individual customer contracts.",
+    "question_type": "policy_sensitive",
+    "difficulty": "medium",
+    "expected_doc_ids": [],
+    "department_scope": ["legal", "sales"]
+  },
+  {
+    "id": "a1b2c3d4-0009-0000-0000-000000000009",
+    "question": "Based on past incidents involving BillingService, what is the highest-risk change we could make?",
+    "ground_truth": "Historical incident analysis for BillingService identifies recurring failure modes that represent the highest risk for future changes.",
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_doc_ids": [],
+    "department_scope": ["engineering"]
+  },
+  {
+    "id": "a1b2c3d4-0010-0000-0000-000000000010",
+    "question": "Can we retain support ticket data for FinTech Partners beyond 2 years?",
+    "ground_truth": "Per the Data Retention Policy, support ticket data is retained for 2 years unless a customer contract specifies otherwise.",
+    "question_type": "policy_sensitive",
+    "difficulty": "medium",
+    "expected_doc_ids": [],
+    "department_scope": ["legal", "support"]
+  }
+]

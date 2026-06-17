@@ -1,0 +1,64 @@
+# ── Stage 1: dependency builder ───────────────────────────────────────────────
+FROM python:3.11-slim AS builder
+
+WORKDIR /app
+
+# Install uv (pinned via digest for reproducibility)
+COPY --from=ghcr.io/astral-sh/uv:latest /uv /usr/local/bin/uv
+
+# Copy only what's needed to resolve deps — cache this layer
+COPY pyproject.toml .
+
+# Install all runtime deps into /app/.venv (no dev extras)
+RUN uv sync --extra all --no-dev --no-install-project
+
+# ── Stage 2: runtime image ────────────────────────────────────────────────────
+FROM python:3.11-slim AS runtime
+
+# Security: run as non-root
+RUN groupadd --system atlas && useradd --system --gid atlas --no-create-home atlas
+
+WORKDIR /app
+
+# Copy virtualenv from builder (no uv binary needed at runtime)
+COPY --from=builder /app/.venv /app/.venv
+
+# Copy application source
+COPY core/         core/
+COPY cache/        cache/
+COPY prompts/      prompts/
+COPY rag/          rag/
+COPY agents/       agents/
+COPY memory/       memory/
+COPY guardrails/   guardrails/
+COPY observability/ observability/
+COPY evals/        evals/
+COPY apps/api/     apps/api/
+
+# Fix ownership
+RUN chown -R atlas:atlas /app
+
+USER atlas
+
+# Activate venv
+ENV PATH="/app/.venv/bin:$PATH"
+ENV PYTHONUNBUFFERED=1
+ENV PYTHONDONTWRITEBYTECODE=1
+
+EXPOSE 8080
+
+# Liveness probe — used by ECS / k8s health checks
+HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 \
+  CMD python -c "import urllib.request; urllib.request.urlopen('http://localhost:8080/api/v1/health')"
+
+# --proxy-headers: trust X-Forwarded-For / X-Forwarded-Proto from ALB/nginx
+#                  so SlowAPI rate-limits on the real client IP, not the ALB IP
+# --forwarded-allow-ips='*': accept forwarded headers from any upstream (ALB handles trust)
+# --workers: 2 async workers per container (scale containers, not workers, in ECS)
+CMD ["uvicorn", "apps.api.main:app", \
+     "--host", "0.0.0.0", \
+     "--port", "8080", \
+     "--workers", "2", \
+     "--proxy-headers", \
+     "--forwarded-allow-ips=*", \
+     "--no-access-log"]

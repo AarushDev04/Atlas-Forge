@@ -1,0 +1,211 @@
+version: "3.9"
+
+# Atlas Forge — Full Infrastructure Stack
+# Run: docker compose up -d
+# Stops: docker compose down
+
+networks:
+  atlas:
+    driver: bridge
+
+volumes:
+  qdrant_data:
+  neo4j_data:
+  neo4j_logs:
+  opensearch_data:
+  redis_data:
+  langfuse_postgres_data:
+  prometheus_data:
+  grafana_data:
+
+services:
+
+  # ─── Vector Database ─────────────────────────────────────────────────────
+  qdrant:
+    image: qdrant/qdrant:v1.9.4
+    container_name: atlas-qdrant
+    ports:
+      - "6333:6333"   # HTTP REST
+      - "6334:6334"   # gRPC
+    volumes:
+      - qdrant_data:/qdrant/storage
+    environment:
+      QDRANT__SERVICE__GRPC_PORT: 6334
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:6333/healthz"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks: [atlas]
+
+  # ─── Chroma (Experimentation Store) ─────────────────────────────────────
+  chroma:
+    image: chromadb/chroma:0.5.4
+    container_name: atlas-chroma
+    ports:
+      - "8001:8000"
+    volumes:
+      - ./infrastructure/chroma_data:/chroma/chroma
+    environment:
+      ANONYMIZED_TELEMETRY: "False"
+      ALLOW_RESET: "True"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/v1/heartbeat"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks: [atlas]
+
+  # ─── Graph Database ──────────────────────────────────────────────────────
+  neo4j:
+    image: neo4j:5.20-community
+    container_name: atlas-neo4j
+    ports:
+      - "7474:7474"   # HTTP Browser
+      - "7687:7687"   # Bolt
+    volumes:
+      - neo4j_data:/data
+      - neo4j_logs:/logs
+    environment:
+      NEO4J_AUTH: neo4j/atlas_forge_secret
+      NEO4J_PLUGINS: '["apoc", "graph-data-science"]'
+      NEO4J_dbms_security_procedures_unrestricted: apoc.*,gds.*
+      NEO4J_dbms_memory_heap_initial__size: 512m
+      NEO4J_dbms_memory_heap_max__size: 1G
+    healthcheck:
+      test: ["CMD", "cypher-shell", "-u", "neo4j", "-p", "atlas_forge_secret", "RETURN 1"]
+      interval: 15s
+      timeout: 10s
+      retries: 8
+    networks: [atlas]
+
+  # ─── Lexical Search (BM25) ───────────────────────────────────────────────
+  opensearch:
+    image: opensearchproject/opensearch:2.14.0
+    container_name: atlas-opensearch
+    ports:
+      - "9200:9200"
+      - "9600:9600"   # Performance Analyzer
+    volumes:
+      - opensearch_data:/usr/share/opensearch/data
+    environment:
+      discovery.type: single-node
+      bootstrap.memory_lock: "true"
+      OPENSEARCH_JAVA_OPTS: "-Xms512m -Xmx512m"
+      plugins.security.disabled: "true"   # dev mode — enable TLS for prod
+    ulimits:
+      memlock:
+        soft: -1
+        hard: -1
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9200/_cluster/health"]
+      interval: 15s
+      timeout: 10s
+      retries: 8
+    networks: [atlas]
+
+  # ─── Redis (Memory Store) ────────────────────────────────────────────────
+  redis:
+    image: redis:7.2-alpine
+    container_name: atlas-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    command: redis-server --appendonly yes --maxmemory 256mb --maxmemory-policy allkeys-lru
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    networks: [atlas]
+
+  # ─── Langfuse (LLM Observability) ───────────────────────────────────────
+  langfuse-postgres:
+    image: postgres:15-alpine
+    container_name: atlas-langfuse-db
+    environment:
+      POSTGRES_USER: langfuse
+      POSTGRES_PASSWORD: langfuse_secret
+      POSTGRES_DB: langfuse
+    volumes:
+      - langfuse_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U langfuse"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    networks: [atlas]
+
+  langfuse:
+    image: langfuse/langfuse:2
+    container_name: atlas-langfuse
+    ports:
+      - "3000:3000"
+    depends_on:
+      langfuse-postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://langfuse:langfuse_secret@langfuse-postgres:5432/langfuse
+      NEXTAUTH_SECRET: langfuse-nextauth-secret-dev
+      NEXTAUTH_URL: http://localhost:3000
+      SALT: langfuse-salt-dev
+      TELEMETRY_ENABLED: "false"
+      LANGFUSE_ENABLE_EXPERIMENTAL_FEATURES: "true"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3000/api/public/health"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+    networks: [atlas]
+
+  # ─── Prometheus ──────────────────────────────────────────────────────────
+  prometheus:
+    image: prom/prometheus:v2.52.0
+    container_name: atlas-prometheus
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./infrastructure/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml
+      - prometheus_data:/prometheus
+    command:
+      - "--config.file=/etc/prometheus/prometheus.yml"
+      - "--storage.tsdb.path=/prometheus"
+      - "--web.enable-lifecycle"
+    networks: [atlas]
+
+  # ─── Grafana ─────────────────────────────────────────────────────────────
+  grafana:
+    image: grafana/grafana:10.4.3
+    container_name: atlas-grafana
+    ports:
+      - "3001:3000"
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./infrastructure/grafana/provisioning:/etc/grafana/provisioning
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: atlas_admin
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /etc/grafana/provisioning/dashboards/atlas_forge.json
+    depends_on:
+      - prometheus
+    networks: [atlas]
+
+  # ─── vLLM (Optional — requires GPU or sufficient RAM) ────────────────────
+  # Uncomment to enable local LLM serving via OpenAI-compatible API
+  # vllm:
+  #   image: vllm/vllm-openai:latest
+  #   container_name: atlas-vllm
+  #   ports:
+  #     - "8000:8000"
+  #   environment:
+  #     MODEL: meta-llama/Meta-Llama-3.1-8B-Instruct
+  #     MAX_MODEL_LEN: 8192
+  #   deploy:
+  #     resources:
+  #       reservations:
+  #         devices:
+  #           - driver: nvidia
+  #             count: 1
+  #             capabilities: [gpu]
+  #   networks: [atlas]

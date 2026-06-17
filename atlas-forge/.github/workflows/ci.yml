@@ -1,0 +1,192 @@
+name: Atlas Forge CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+env:
+  PYTHON_VERSION: "3.11"
+  EVAL_FAITHFULNESS_THRESHOLD: "0.85"
+  EVAL_RECALL_THRESHOLD: "0.80"
+
+jobs:
+  # ─── Lint + Type Check ──────────────────────────────────────────────────────
+  lint:
+    name: Lint & Type Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v3
+        with:
+          version: "latest"
+
+      - name: Set up Python
+        run: uv python install ${{ env.PYTHON_VERSION }}
+
+      - name: Install dependencies
+        run: uv sync --extra all
+
+      - name: Run ruff linter
+        run: uv run ruff check .
+
+      - name: Run ruff formatter check
+        run: uv run ruff format --check .
+
+      - name: Run mypy type checker
+        run: uv run mypy agents/ rag/ memory/ guardrails/ evals/ observability/ apps/api/
+        continue-on-error: true   # warnings only for now
+
+  # ─── Unit Tests ─────────────────────────────────────────────────────────────
+  unit-tests:
+    name: Unit Tests
+    runs-on: ubuntu-latest
+    needs: lint
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v3
+
+      - name: Set up Python
+        run: uv python install ${{ env.PYTHON_VERSION }}
+
+      - name: Install dependencies
+        run: uv sync --extra all
+
+      - name: Run unit tests
+        run: uv run pytest tests/unit/ -v --tb=short
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+
+      - name: Upload coverage
+        uses: codecov/codecov-action@v4
+        with:
+          token: ${{ secrets.CODECOV_TOKEN }}
+          files: coverage.xml
+        continue-on-error: true
+
+  # ─── Integration Tests ───────────────────────────────────────────────────────
+  integration-tests:
+    name: Integration Tests
+    runs-on: ubuntu-latest
+    needs: unit-tests
+    services:
+      qdrant:
+        image: qdrant/qdrant:v1.9.4
+        ports:
+          - 6333:6333
+      redis:
+        image: redis:7.2-alpine
+        ports:
+          - 6379:6379
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v3
+
+      - name: Set up Python
+        run: uv python install ${{ env.PYTHON_VERSION }}
+
+      - name: Install dependencies
+        run: uv sync --extra all
+
+      - name: Run integration tests
+        run: uv run pytest tests/integration/ -v --tb=short --timeout=120
+        env:
+          QDRANT_URL: http://localhost:6333
+          REDIS_URL: redis://localhost:6379/0
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+
+  # ─── Eval Gate ───────────────────────────────────────────────────────────────
+  eval-gate:
+    name: Evaluation Gate
+    runs-on: ubuntu-latest
+    needs: integration-tests
+    if: github.ref == 'refs/heads/main'
+    services:
+      qdrant:
+        image: qdrant/qdrant:v1.9.4
+        ports:
+          - 6333:6333
+      redis:
+        image: redis:7.2-alpine
+        ports:
+          - 6379:6379
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v3
+
+      - name: Set up Python
+        run: uv python install ${{ env.PYTHON_VERSION }}
+
+      - name: Install dependencies
+        run: uv sync --extra all
+
+      - name: Generate synthetic corpus
+        run: uv run python datasets/generate_corpus.py
+
+      - name: Run ingestion (small batch for CI)
+        run: uv run python -m rag.ingestion.pipeline --source datasets/
+        env:
+          QDRANT_URL: http://localhost:6333
+          REDIS_URL: redis://localhost:6379/0
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+
+      - name: Run Ragas eval (25 questions)
+        id: eval
+        run: |
+          uv run python -c "
+          import asyncio, json
+          from evals.ragas_suite import run_ragas_eval
+          from pathlib import Path
+
+          results = asyncio.run(run_ragas_eval(limit=25))
+          print(json.dumps(results, indent=2))
+
+          faithfulness = results.get('faithfulness', 0)
+          recall = results.get('context_recall', 0)
+
+          faithfulness_threshold = float('${{ env.EVAL_FAITHFULNESS_THRESHOLD }}')
+          recall_threshold = float('${{ env.EVAL_RECALL_THRESHOLD }}')
+
+          if faithfulness < faithfulness_threshold:
+              print(f'FAIL: faithfulness {faithfulness:.3f} < {faithfulness_threshold}')
+              exit(1)
+          if recall < recall_threshold:
+              print(f'FAIL: context_recall {recall:.3f} < {recall_threshold}')
+              exit(1)
+          print(f'PASS: faithfulness={faithfulness:.3f} recall={recall:.3f}')
+          "
+        env:
+          QDRANT_URL: http://localhost:6333
+          REDIS_URL: redis://localhost:6379/0
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+
+      - name: Save eval results as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-results
+          path: evals/results/
+
+  # ─── Docker Build ─────────────────────────────────────────────────────────────
+  docker-build:
+    name: Docker Build Check
+    runs-on: ubuntu-latest
+    needs: lint
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build API image
+        uses: docker/build-push-action@v5
+        with:
+          context: .
+          file: infrastructure/docker/Dockerfile.api
+          push: false
+          tags: atlas-forge-api:ci

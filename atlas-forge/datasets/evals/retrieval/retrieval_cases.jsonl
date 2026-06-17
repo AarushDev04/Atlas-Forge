@@ -1,0 +1,30 @@
+{"id": "RET-0001", "query": "How do I troubleshoot Graph Query API issues?", "expected_sources": ["docs/product/graph_query_api_overview.md"], "expected_team": "Data Engineering"}
+{"id": "RET-0002", "query": "How do I troubleshoot Search Service issues?", "expected_sources": ["docs/product/search_service_overview.md"], "expected_team": "Search Platform"}
+{"id": "RET-0003", "query": "How do I troubleshoot Docs Portal issues?", "expected_sources": ["docs/product/docs_portal_overview.md"], "expected_team": "Platform Engineering"}
+{"id": "RET-0004", "query": "How do I troubleshoot Auth Service issues?", "expected_sources": ["docs/product/auth_service_overview.md"], "expected_team": "Identity Platform"}
+{"id": "RET-0005", "query": "How do I troubleshoot Ticketing Service issues?", "expected_sources": ["docs/product/ticketing_service_overview.md"], "expected_team": "Customer Support"}
+{"id": "RET-0006", "query": "How do I troubleshoot Docs Portal issues?", "expected_sources": ["docs/product/docs_portal_overview.md"], "expected_team": "Platform Engineering"}
+{"id": "RET-0007", "query": "How do I troubleshoot Auth Service issues?", "expected_sources": ["docs/product/auth_service_overview.md"], "expected_team": "Identity Platform"}
+{"id": "RET-0008", "query": "How do I troubleshoot Docs Portal issues?", "expected_sources": ["docs/product/docs_portal_overview.md"], "expected_team": "Platform Engineering"}
+{"id": "RET-0009", "query": "How do I troubleshoot Notification Service issues?", "expected_sources": ["docs/product/notification_service_overview.md"], "expected_team": "Platform Engineering"}
+{"id": "RET-0010", "query": "How do I troubleshoot Graph Query API issues?", "expected_sources": ["docs/product/graph_query_api_overview.md"], "expected_team": "Data Engineering"}
+{"id": "RET-0011", "query": "How do I troubleshoot Notification Service issues?", "expected_sources": ["docs/product/notification_service_overview.md"], "expected_team": "Platform Engineering"}
+{"id": "RET-0012", "query": "How do I troubleshoot Docs Portal issues?", "expected_sources": ["docs/product/docs_portal_overview.md"], "expected_team": "Platform Engineering"}
+{"id": "RET-0013", "query": "How do I troubleshoot Graph Query API issues?", "expected_sources": ["docs/product/graph_query_api_overview.md"], "expected_team": "Data Engineering"}
+{"id": "RET-0014", "query": "How do I troubleshoot Ticketing Service issues?", "expected_sources": ["docs/product/ticketing_service_overview.md"], "expected_team": "Customer Support"}
+{"id": "RET-0015", "query": "How do I troubleshoot Search Service issues?", "expected_sources": ["docs/product/search_service_overview.md"], "expected_team": "Search Platform"}
+{"id": "RET-0016", "query": "How do I troubleshoot Notification Service issues?", "expected_sources": ["docs/product/notification_service_overview.md"], "expected_team": "Platform Engineering"}
+{"id": "RET-0017", "query": "How do I troubleshoot Search Service issues?", "expected_sources": ["docs/product/search_service_overview.md"], "expected_team": "Search Platform"}
+{"id": "RET-0018", "query": "How do I troubleshoot Auth Service issues?", "expected_sources": ["docs/product/auth_service_overview.md"], "expected_team": "Identity Platform"}
+{"id": "RET-0019", "query": "How do I troubleshoot Auth Service issues?", "expected_sources": ["docs/product/auth_service_overview.md"], "expected_team": "Identity Platform"}
+{"id": "RET-0020", "query": "How do I troubleshoot Incident Console issues?", "expected_sources": ["docs/product/incident_console_overview.md"], "expected_team": "Observability"}
+{"id": "RET-0021", "query": "How do I troubleshoot Auth Service issues?", "expected_sources": ["docs/product/auth_service_overview.md"], "expected_team": "Identity Platform"}
+{"id": "RET-0022", "query": "How do I troubleshoot Auth Service issues?", "expected_sources": ["docs/product/auth_service_overview.md"], "expected_team": "Identity Platform"}
+{"id": "RET-0023", "query": "How do I troubleshoot Graph Query API issues?", "expected_sources": ["docs/product/graph_query_api_overview.md"], "expected_team": "Data Engineering"}
+{"id": "RET-0024", "query": "How do I troubleshoot Ticketing Service issues?", "expected_sources": ["docs/product/ticketing_service_overview.md"], "expected_team": "Customer Support"}
+{"id": "RET-0025", "query": "How do I troubleshoot Auth Service issues?", "expected_sources": ["docs/product/auth_service_overview.md"], "expected_team": "Identity Platform"}
+{"id": "RET-0026", "query": "How do I troubleshoot Billing Service issues?", "expected_sources": ["docs/product/billing_service_overview.md"], "expected_team": "Billing Ops"}
+{"id": "RET-0027", "query": "How do I troubleshoot Ticketing Service issues?", "expected_sources": ["docs/product/ticketing_service_overview.md"], "expected_team": "Customer Support"}
+{"id": "RET-0028", "query": "How do I troubleshoot Billing Service issues?", "expected_sources": ["docs/product/billing_service_overview.md"], "expected_team": "Billing Ops"}
+{"id": "RET-0029", "query": "How do I troubleshoot Billing Service issues?", "expected_sources": ["docs/product/billing_service_overview.md"], "expected_team": "Billing Ops"}
+{"id": "RET-0030", "query": "How do I troubleshoot Search Service issues?", "expected_sources": ["docs/product/search_service_overview.md"], "expected_team": "Search Platform"}

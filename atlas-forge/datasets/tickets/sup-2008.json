@@ -1,0 +1,10 @@
+{
+  "ticket_id": "SUP-2008",
+  "customer": "Globex",
+  "service": "Billing Service",
+  "issue": "Revenue dashboard is missing events from yesterday.",
+  "priority": "High",
+  "status": "triaged",
+  "assigned_team": "Billing Ops",
+  "resolution_hint": "Reprocess delayed Kafka messages and compare ledger counts."
+}

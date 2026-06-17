@@ -1,0 +1,10 @@
+{
+  "ticket_id": "SUP-2001",
+  "customer": "Acme Corp",
+  "service": "Auth Service",
+  "issue": "Users are seeing login timeouts in APAC.",
+  "priority": "High",
+  "status": "resolved",
+  "assigned_team": "Identity Platform",
+  "resolution_hint": "Check Redis latency, KMS health, and recent auth deploys."
+}

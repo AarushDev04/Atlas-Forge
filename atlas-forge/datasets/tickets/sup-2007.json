@@ -1,0 +1,10 @@
+{
+  "ticket_id": "SUP-2007",
+  "customer": "Acme Corp",
+  "service": "Auth Service",
+  "issue": "Token refresh succeeds for some users but fails for others.",
+  "priority": "High",
+  "status": "open",
+  "assigned_team": "Identity Platform",
+  "resolution_hint": "Inspect signing key rotation and token cache invalidation."
+}

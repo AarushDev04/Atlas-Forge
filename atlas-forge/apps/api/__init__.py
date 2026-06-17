@@ -1,0 +1,1 @@
+"""Atlas Forge FastAPI gateway."""
